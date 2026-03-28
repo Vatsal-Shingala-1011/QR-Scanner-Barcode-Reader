@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- QR Code Scanner Icon -->
+    <group
+        android:translateX="24"
+        android:translateY="24">
+
+        <!-- QR pattern squares -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M8,8h16v16h-16z" />
+        <path
+            android:fillColor="#2196F3"
+            android:pathData="M11,11h10v10h-10z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M14,14h4v4h-4z" />
+
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M36,8h16v16h-16z" />
+        <path
+            android:fillColor="#2196F3"
+            android:pathData="M39,11h10v10h-10z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M42,14h4v4h-4z" />
+
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M8,36h16v16h-16z" />
+        <path
+            android:fillColor="#2196F3"
+            android:pathData="M11,39h10v10h-10z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M14,42h4v4h-4z" />
+
+        <!-- Data dots -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M28,28h4v4h-4z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M36,28h4v4h-4z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M28,36h4v4h-4z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M44,36h4v4h-4z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M36,44h4v4h-4z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M44,44h4v4h-4z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M28,44h4v4h-4z" />
+
+        <!-- Scanner line -->
+        <path
+            android:fillColor="#4CAF50"
+            android:pathData="M6,30h48v1.5h-48z" />
+
+        <!-- Corner brackets -->
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:pathData="M4,16V4h12"
+            android:fillColor="@android:color/transparent" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:pathData="M44,4h12v12"
+            android:fillColor="@android:color/transparent" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:pathData="M4,44v12h12"
+            android:fillColor="@android:color/transparent" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:pathData="M56,44v12h-12"
+            android:fillColor="@android:color/transparent" />
+    </group>
+</vector>
