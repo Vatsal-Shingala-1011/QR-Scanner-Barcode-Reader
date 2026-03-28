@@ -1,6 +1,8 @@
 package com.qrscanner.app.ui.screens
 
 import android.Manifest
+import android.appwidget.AppWidgetManager
+import android.content.ComponentName
 import android.content.Context
 import android.os.Build
 import android.os.VibrationEffect
@@ -38,6 +40,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.FlashOff
 import androidx.compose.material.icons.filled.FlashOn
 import androidx.compose.material.icons.filled.History
+import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material.icons.rounded.QrCodeScanner
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -71,6 +74,7 @@ import com.qrscanner.app.ui.theme.NeonBlue
 import com.qrscanner.app.ui.theme.NeonGreen
 import com.qrscanner.app.ui.theme.NeonPurple
 import com.qrscanner.app.viewmodel.ScannerViewModel
+import com.qrscanner.app.widget.QRScannerWidgetReceiver
 
 @OptIn(ExperimentalPermissionsApi::class)
 @Composable
@@ -240,6 +244,13 @@ fun ScannerScreen(
                             activeColor = NeonPurple,
                             onClick = onNavigateToHistory
                         )
+                        GlassActionButton(
+                            icon = Icons.Default.Widgets,
+                            label = "Widget",
+                            isActive = false,
+                            activeColor = NeonBlue,
+                            onClick = { requestAddWidget(context) }
+                        )
                     }
                 }
             }
@@ -356,4 +367,14 @@ private fun vibrateDevice(context: Context) {
             }
         }
     } catch (_: Exception) { }
+}
+
+private fun requestAddWidget(context: Context) {
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+        val appWidgetManager = AppWidgetManager.getInstance(context)
+        val widgetProvider = ComponentName(context, QRScannerWidgetReceiver::class.java)
+        if (appWidgetManager.isRequestPinAppWidgetSupported) {
+            appWidgetManager.requestPinAppWidget(widgetProvider, null, null)
+        }
+    }
 }

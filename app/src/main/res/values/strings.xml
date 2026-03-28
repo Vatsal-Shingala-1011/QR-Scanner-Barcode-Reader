@@ -23,4 +23,6 @@
     <string name="cancel">Cancel</string>
     <string name="copied">Copied to clipboard</string>
     <string name="favorites">Favorites</string>
+    <string name="widget_description">Quick access to QR Code Scanner with scan count</string>
+    <string name="widget_label">QR Scanner</string>
 </resources>

@@ -16,4 +16,11 @@
 
     <!-- Splash / Icon background -->
     <color name="ic_launcher_background">#FF2196F3</color>
+
+    <!-- Widget colors -->
+    <color name="widget_bg_color">#FF0F1328</color>
+    <color name="widget_cyan">#FF00E5FF</color>
+    <color name="widget_dark_text">#FF0A0E21</color>
+    <color name="widget_white">#FFFFFFFF</color>
+    <color name="widget_dim_white">#99FFFFFF</color>
 </resources>

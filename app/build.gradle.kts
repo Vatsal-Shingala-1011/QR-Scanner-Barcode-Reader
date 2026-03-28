@@ -112,6 +112,9 @@ dependencies {
     // Coil for image loading
     implementation("io.coil-kt:coil-compose:2.5.0")
 
+    // Glance (App Widgets with Compose)
+    implementation("androidx.glance:glance-appwidget:1.0.0")
+
     // Debugging
     debugImplementation("androidx.compose.ui:ui-tooling")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
